@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MemoryMatchGame</string>
+    <string name="difficulty_label">Difficulty: %s</string>
+    <string name="moves_label">Moves: %d</string>
+    <string name="pairs_label">Pairs: %d/%d</string>
+    <string name="score_saved">Score saved!</string>
+    <string name="game_won_message">You won in %d moves!</string>
+    <string name="your_high_scores">Your High Scores:</string>
+    <string name="no_scores_yet">No scores yet. Play the game to get your first score!</string>
+    <string name="score_format">Score: %d - Date: %s</string>
+    <string name="unknown_date">Unknown Date</string>
+</resources>
